@@ -1,0 +1,32 @@
+{
+  "note": "可选经典风格预设；仅在用户明确要求保守、正式或规范风格时使用。colors 顺序：primary、secondary、light、bg、accent",
+  "palettes": [
+    {"name": "Modern & Wellness", "colors": ["006d77", "83c5be", "edf6f9", "ffddd2", "e29578"], "style": "fresh", "use": "healthcare, wellness, spa"},
+    {"name": "Business & Authority", "colors": ["2b2d42", "8d99ae", "edf2f4", "ef233c", "d90429"], "style": "formal", "use": "annual report, finance, corporate, government"},
+    {"name": "Nature & Outdoors", "colors": ["606c38", "283618", "fefae0", "dda15e", "bc6c25"], "style": "earthy", "use": "outdoor, environment, agriculture, culture"},
+    {"name": "Vintage & Academic", "colors": ["780000", "c1121f", "fdf0d5", "003049", "669bbc"], "style": "scholarly", "use": "academic, history, museum, heritage"},
+    {"name": "Tech & Corporate", "colors": ["0d1b2a", "415a77", "778da9", "e0e1dd", "1b263b"], "style": "modern", "use": "tech, consulting, B2B"},
+    {"name": "Warm & Energetic", "colors": ["d62828", "f77f00", "fcbf49", "eae2b7", "003049"], "style": "bold", "use": "marketing, sales, sports"},
+    {"name": "Elegant & Luxury", "colors": ["1a1a1a", "4a4a4a", "888888", "d4af37", "f5f5f5"], "style": "premium", "use": "luxury, jewelry, high-end"},
+    {"name": "Fresh & Natural", "colors": ["2d6a4f", "74c69c", "b7e4c7", "d8f3dc", "1b4332"], "style": "natural", "use": "eco, health, agriculture"},
+    {"name": "Creative & Bold", "colors": ["7209b7", "560bad", "480ca8", "3a0ca3", "f72585"], "style": "creative", "use": "design, startup"},
+    {"name": "Trust & Stability", "colors": ["1e3a8a", "3b82f6", "93c5fd", "dbeafe", "1e40af"], "style": "reliable", "use": "banking, insurance, B2B"},
+    {"name": "Earth & Warmth", "colors": ["7f5539", "9c6644", "dda15e", "fefae0", "606c38"], "style": "organic", "use": "food, craft, artisan"},
+    {"name": "Ocean & Calm", "colors": ["03045e", "0077b6", "00b4d8", "90e0ef", "caf0f8"], "style": "cool", "use": "marine, travel, wellness"},
+    {"name": "Minimal & Mono", "colors": ["212529", "495057", "868e96", "dee2e6", "f8f9fa"], "style": "minimal", "use": "portfolio, architecture, photography"},
+    {"name": "Sunset & Warmth", "colors": ["e63946", "f4a261", "e9c46a", "2a9d8f", "264653"], "style": "balanced", "use": "lifestyle, hospitality, tourism"},
+    {"name": "Forest & Depth", "colors": ["081c15", "1b4332", "2d6a4f", "40916c", "74c69d"], "style": "serious", "use": "sustainability, finance"},
+    {"name": "Sakura & Soft", "colors": ["ffc2d1", "ffb3c6", "fb6f92", "8a817c", "463f3a"], "style": "soft", "use": "beauty, fashion, wedding"},
+    {"name": "Neon & Night", "colors": ["0d0221", "190b28", "261447", "ff3864", "2de1fc"], "style": "neon", "use": "gaming, nightlife, crypto"},
+    {"name": "Coffee & Craft", "colors": ["432818", "99582a", "bb9457", "ffe6a7", "6f1d1b"], "style": "artisan", "use": "cafe, bakery, artisan"}
+  ],
+  "type_scale": {"note": ">=10-12, body 14-16, subtitle 18-22, page title 28-36, hero 44-60, data 60-96 (pt); 相邻文字字号差 >= 20%"},
+  "spacing": {"icon-text": "0.08-0.15", "list-item": "0.15-0.25", "card-padding": "0.2-0.4", "group": "0.3-0.5", "safe-margin": "0.4-0.6", "block": "0.5-0.8", "unit": "inch"},
+  "page_rhythm": ["cover", "toc/agenda", "section divider", "content xN", "summary/CTA"],
+  "recipes": {
+    "sharp-compact": {"radius": "<=0.03", "use": "finance/data"},
+    "soft-balanced": {"radius": "0.08", "use": "corporate"},
+    "rounded-spacious": {"radius": "0.15", "use": "product/marketing"},
+    "pill-airy": {"radius": "height/2", "use": "launch/brand"}
+  }
+}
